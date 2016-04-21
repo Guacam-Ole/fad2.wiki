@@ -7,3 +7,7 @@ Each communication is done up to five times automatically. If that did not work 
 * Thumbnail Download :This will just be ignored and the next Image will be processed
 * Delete an Image after download :This will also be ignored.
 Honstely I am sorry about that (You can't imagine how angry I got on testing, when this stuff happened all over again). I can't do anything about it
+
+### Have you tried turning it off and on again?
+No, seriously: Did you? 
+The FlashAir goes into a sleep mode after a while to save battery power. This is done regardless if you are accessing it or not. So turning off the power of your camera and on again (and wait about 10 seconds) solves it, if you get the message, that the flashair cannot be found.
