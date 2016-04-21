@@ -6,7 +6,8 @@ Each communication is done up to five times automatically. If that did not work 
 * Image Download: A message will Pop up. You have to decide how to handle this
 * Thumbnail Download :This will just be ignored and the next Image will be processed
 * Delete an Image after download :This will also be ignored.
-Honstely I am sorry about that (You can't imagine how angry I got on testing, when this stuff happened all over again). I can't do anything about it
+
+Honestly I am sorry about that (You can't imagine how angry I got on testing, when this stuff happened all over again). I can't do anything about it
 
 ### Have you tried turning it off and on again?
 No, seriously: Did you? 
