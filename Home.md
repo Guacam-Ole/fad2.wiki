@@ -13,7 +13,8 @@ I have absolutely nothing to do with Toshiba. I just own a Flashair and needed a
 
 ## Installation & Setup
 Installation should be easy. But Setup really is crucial on this topic. Be sure to read the suggestions carefully; Especially if you encounter any problems
-[Setup](https://github.com/OleAlbers/fad2/wiki/Installation-and-Setup)
+
+[Setup instructions](https://github.com/OleAlbers/fad2/wiki/Installation-and-Setup)
 
 ## Working with FAD2
 Once you are setup, everything should go quite smooth. Nonetheless: Here are some instructions
