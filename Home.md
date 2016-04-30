@@ -17,7 +17,5 @@ Installation should be easy. But Setup really is crucial on this topic. Be sure 
 [Setup instructions](https://github.com/OleAlbers/fad2/wiki/Installation-and-Setup)
 
 ## Working with FAD2
-Once you are setup, everything should go quite smooth. Nonetheless: Here are some instructions
+Once you are setup, everything should go quite smooth. Follow the help document under the "Help"-folder if you need any help, though
 
-## Privacy
-When checking for updates, FAD sends some anonymous data like the version you have installed or the screen resolution. These informations help making FAD2 better. Absolutely NO personal data is collected. No Unique Id, no IP-Address. But don't just take my word for it: Check the [Sourcecode](https://github.com/OleAlbers/fad2)
