@@ -1,5 +1,5 @@
 # Known (Connection) Issues
-My personal experiance is that timeouts and disconnects are a normal behaviour on the FlashAir. FAD2 tries to handle these problems as good as possible. But sometimes it just cannot.
+My personal experience is that timeouts and disconnects are a normal behavior on the FlashAir. FAD2 tries to handle these problems as good as possible. But sometimes it just cannot.
 
 ## Just try again
 Each communication is done up to five times automatically. If that did not work FAD2 acts depending on the command that failed:
@@ -12,4 +12,4 @@ Honestly I am sorry about that (You can't imagine how angry I got on testing, wh
 ### Have you tried turning it off and on again?
 No, seriously: Did you? 
 
-The FlashAir goes into a sleep mode after a while to save battery power. This is done regardless if you are accessing it or not. So turning off the power of your camera and on again (and wait about 10 seconds) solves it, if you get the message, that the flashair cannot be found.
+The FlashAir goes into a sleep mode after a while to save battery power. This is done regardless if you are accessing it or not. So turning off the power of your camera and on again (and wait about 10 seconds) solves it, if you get the message, that the FlashAir cannot be found.
