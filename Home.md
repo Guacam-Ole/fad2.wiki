@@ -19,3 +19,4 @@ Installation should be easy. But Setup really is crucial on this topic. Be sure 
 ## Working with FAD2
 Once you are setup, everything should go quite smooth. Follow the help document under the "Help"-folder if you need any help, though
 
+[User Help](https://github.com/OleAlbers/fad2/blob/develop/help/index.html)
