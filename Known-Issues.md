@@ -10,6 +10,7 @@ Each communication is done up to five times automatically. If that did not work 
 Honestly I am sorry about that (You can't imagine how angry I got on testing, when this stuff happened all over again). I can't do anything about it
 
 ### Have you tried turning it off and on again?
+https://www.youtube.com/watch?v=p85xwZ_OLX0
 No, seriously: Did you? 
 
 The FlashAir goes into a sleep mode after a while to save battery power. This is done regardless if you are accessing it or not. So turning off the power of your camera and on again (and wait about 10 seconds) solves it, if you get the message, that the FlashAir cannot be found.
