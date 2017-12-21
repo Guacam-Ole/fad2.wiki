@@ -2,7 +2,7 @@
 
 Installation is quite straight-forward. Just follow the onscreen-instructions.
 
-##Setup
+## Setup
 Setup is more critical, though. You want to make sure you use the right properties and directories. First enter the Settings-Menu under File/Settings
 
 You should see a single tab called "Application Settings"
