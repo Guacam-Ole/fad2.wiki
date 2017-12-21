@@ -1,4 +1,5 @@
 ##Installation
+
 Installation is quite straight-forward. Just follow the onscreen-instructions.
 
 ##Setup
